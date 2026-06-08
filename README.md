@@ -92,17 +92,6 @@ Download `banena-juice-supply.html`, double-click it. Done. No server required.
 1. Place `banena-juice-supply.html` and all `.jpeg` files in the same folder.
 2. Open the HTML file in any modern browser.
 
-### Option C — Deploy to Hosting
-
-Upload `banena-juice-supply.html` (and optionally the image files) to any static host:
-
-- **Netlify Drop** — drag-and-drop at [netlify.com/drop](https://app.netlify.com/drop)
-- **GitHub Pages** — commit to a repo, enable Pages in settings
-- **Hostinger / cPanel** — upload via File Manager to `public_html/`
-- **Vercel** — `vercel deploy` in the project folder
-
----
-
 ## 🎨 Design System
 
 ### Colour Palette
@@ -148,38 +137,4 @@ Upload `banena-juice-supply.html` (and optionally the image files) to any static
 | **Business Name** | Banena Juice Supply |
 | **Location** | Inyara, Mbeya, Tanzania |
 | **Operating Hours** | Daily · 7:00 AM – 7:00 PM |
-| **Order Channels** | Phone call · WhatsApp · In-page order form |
-
----
-
-## 🔧 Customisation Guide
-
-### Update contact details
-
-Search for `+255 XXX XXX XXX` in the HTML and replace with the real phone number.
-
-### Update prices
-
-Prices appear inside the `<span class="juice-card__price">` elements in the Menu section.
-
-### Add real images
-
-Replace the `src` attributes on `<img>` tags with your actual file paths or hosted image URLs.
-
-### Change colours
-
-All colours are defined as CSS custom properties at the top of the `<style>` block — edit `--green`, `--amber`, or `--cream` to rebrand instantly.
-
-### Embed a real map
-
-In the Contact section, replace the `.contact__map-placeholder` div with a Google Maps `<iframe>` embed code for Inyara, Mbeya.
-
----
-
-## 📄 Licence
-
-This project was created for **Banena Juice Supply**, Inyara, Mbeya, Tanzania. All rights reserved by the business owner.
-
----
-
-*Made with 🍃 for Inyara, Mbeya — Tanzania's tropical heartland.*
+| **Order Channels** | Phone call · WhatsApp · In-page order form
